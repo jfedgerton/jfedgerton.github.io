@@ -176,6 +176,7 @@
         <summary>Plain Markdown Project List (Fallback)</summary>
         <pre>
 ### Under Review
+- LLM Agents in Canonical ABMs
 - Tremors in the System: Conflict Alignment
 - DynMux: Temporal Community Detection
 - Foreign Policy Elite Messaging
@@ -183,13 +184,12 @@
 - USAID Withdrawal &amp; Aid Network Fragmentation
 
 ### Close to Submission
-- LLM Agents in Canonical ABMs
 - Tenet Media &amp; Russian Cash Infusions
 
 ### In Development
+- Losing the Gate: Border Access &amp; IS Foreign Fighter Rerouting
 - Forest Fires &amp; Forced Labor in Brazil
 - Strategic Warfighting: Bullies, Peers, and Challengers
-- Multiplex GNN Forecasting &amp; Edge Knockouts
 - Landmark Events &amp; School Shooting Newsworthiness
 - Policing Bias &amp; Synthetic Text
 
@@ -218,7 +218,7 @@
         },
         {
           id: "LLM Agents in\nCanonical ABMs",
-          stage: "Close to Submission",
+          stage: "Under Review",
           summary:
             "Places agents built on different large language models in canonical games of conflict and cooperation with known benchmarks. The results show that the choice of model is itself a substantive modeling assumption."
         },
@@ -265,12 +265,6 @@
             "Advances a typology of state aggression and models conflict initiation as a multivariate targeting decision. A Bayesian network model recovers the latent strategic positions of conflict-initiating states."
         },
         {
-          id: "Multiplex GNN\nForecasting &\nEdge Knockouts",
-          stage: "In Development",
-          summary:
-            "Learns country embeddings from six layers of international cooperation with a multiplex graph neural network. Counterfactual edge knockouts show which single ties shift the positions of great powers."
-        },
-        {
           id: "Landmark Events &\nSchool Shooting\nNewsworthiness",
           stage: "In Development",
           summary:
@@ -305,19 +299,22 @@
           stage: "Early Stages",
           summary:
             "Compares foreign policy discussions in conspiratorial and alternative podcasts with mainstream news. The project traces how nontraditional outlets frame international events."
+        },
+        {
+          id: "Losing the Gate:\nIS Foreign Fighter\nRerouting",
+          stage: "In Development",
+          summary:
+            "Examines how changes in border access rerouted the paths Islamic State foreign fighters took into the conflict zone. Data analyses are largely complete."
         }
       ];
 
       /* Curated edgelist based on substantive overlap */
       const links = [
-        { source: "Spatial Violence\nEmbeddings", target: "Multiplex GNN\nForecasting &\nEdge Knockouts" },
         { source: "Spatial Violence\nEmbeddings", target: "LLM Agents in\nCanonical ABMs" },
         { source: "LLM Agents in\nCanonical ABMs", target: "Strategic Warfighting:\nBullies, Peers,\nand Challengers" },
         { source: "LLM Agents in\nCanonical ABMs", target: "Policing Bias &\nSynthetic Text" },
         { source: "Tremors in the System:\nConflict Alignment", target: "Book Project:\nCycles of Conflict" },
         { source: "Tremors in the System:\nConflict Alignment", target: "Strategic Warfighting:\nBullies, Peers,\nand Challengers" },
-        { source: "Tremors in the System:\nConflict Alignment", target: "Multiplex GNN\nForecasting &\nEdge Knockouts" },
-        { source: "DynMux: Temporal\nCommunity Detection", target: "Multiplex GNN\nForecasting &\nEdge Knockouts" },
         { source: "DynMux: Temporal\nCommunity Detection", target: "Tremors in the System:\nConflict Alignment" },
         { source: "DynMux: Temporal\nCommunity Detection", target: "KKK / COINTELPRO\nNetwork Reconstruction" },
         { source: "Foreign Policy\nElite Messaging", target: "Tenet Media &\nRussian Cash Infusions" },
@@ -327,10 +324,12 @@
         { source: "Landmark Events &\nSchool Shooting\nNewsworthiness", target: "Nontraditional News &\nAmerican Foreign Policy" },
         { source: "Landmark Events &\nSchool Shooting\nNewsworthiness", target: "Tenet Media &\nRussian Cash Infusions" },
         { source: "Forest Fires &\nForced Labor in Brazil", target: "Policing Bias &\nSynthetic Text" },
-        { source: "USAID Withdrawal &\nAid Network Fragmentation", target: "Multiplex GNN\nForecasting &\nEdge Knockouts" },
         { source: "USAID Withdrawal &\nAid Network Fragmentation", target: "Tremors in the System:\nConflict Alignment" },
         { source: "Book Project:\nCycles of Conflict", target: "Strategic Warfighting:\nBullies, Peers,\nand Challengers" },
-        { source: "KKK / COINTELPRO\nNetwork Reconstruction", target: "Lumen / Copyright\nLawfare" }
+        { source: "KKK / COINTELPRO\nNetwork Reconstruction", target: "Lumen / Copyright\nLawfare" },
+        { source: "Losing the Gate:\nIS Foreign Fighter\nRerouting", target: "Spatial Violence\nEmbeddings" },
+        { source: "Losing the Gate:\nIS Foreign Fighter\nRerouting", target: "Strategic Warfighting:\nBullies, Peers,\nand Challengers" },
+        { source: "Losing the Gate:\nIS Foreign Fighter\nRerouting", target: "Tremors in the System:\nConflict Alignment" }
       ];
 
       const stageColors = {
